@@ -1,0 +1,17 @@
+{
+  "name": "Atmos Pro — Weather & Trip Intelligence",
+  "short_name": "Atmos Pro",
+  "description": "Hyper-local weather telemetry, Doppler radar, route planner, climate time machine, and AI advisor.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080F1D",
+  "theme_color": "#080F1D",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

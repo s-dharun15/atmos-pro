@@ -24,3 +24,42 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 12mm;
+  }
+
+  body {
+    background: #080F1D !important;
+    color: #F5F8FF !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  aside,
+  nav,
+  header input,
+  header button,
+  canvas {
+    display: none !important;
+  }
+
+  header {
+    position: static !important;
+    border: none !important;
+    padding: 0 0 12px 0 !important;
+  }
+
+  header::before {
+    content: "ATMOS PRO — OFFICIAL METEOROLOGICAL & TELEMETRY REPORT";
+    display: block;
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    color: #00B8E8 !important;
+    padding-bottom: 8px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  }
+}
+
